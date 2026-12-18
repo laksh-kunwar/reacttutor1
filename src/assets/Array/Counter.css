@@ -1,0 +1,41 @@
+body{
+    margin: 0;
+    padding: 0;
+
+}
+.head{
+    text-align: center;
+    color: brown;
+   height: 62px;
+  
+   
+}
+.btns{
+    height: 100%;
+
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content:space-around;
+  
+   
+   
+}
+
+.btn{
+    width:250px;
+    font-size: 30px;
+    border-radius: 12px;
+  background-color: red;
+  color:transparent;
+  background-clip: text;
+}
+
+.count{
+    position: absolute;
+    text-align: center;
+    top:200px;
+    font-size: 45px;
+    color: rgb(103, 95, 95);
+}
+
